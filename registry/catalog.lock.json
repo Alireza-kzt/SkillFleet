@@ -2,7 +2,7 @@
   "schema": 1,
   "skills": {
     "api-and-interface-design": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -24,7 +24,7 @@
       "url": "https://github.com/openai/skills.git"
     },
     "caveman": {
-      "commit": "2e068f735253cce28256744804785f01887d9646",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
       "license": "Apache-2.0 OR MIT",
       "license_paths": [
         "LICENSE",
@@ -37,7 +37,7 @@
       "url": "https://github.com/JuliusBrussee/caveman.git"
     },
     "ci-cd-and-automation": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -45,11 +45,11 @@
       "path": "skills/ci-cd-and-automation",
       "ref": "main",
       "source": "addy-osmani",
-      "tree": "7da17da7c380f6890d4fb495cd9adcf57d6d812a",
+      "tree": "791404ce5df5d764cb5f947ae317a9d8f39e8a95",
       "url": "https://github.com/addyosmani/agent-skills.git"
     },
     "code-review": {
-      "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -57,11 +57,11 @@
       "path": "skills/engineering/code-review",
       "ref": "main",
       "source": "matt-pocock",
-      "tree": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
+      "tree": "a9a6c457e738cf5761263878fb5a85c80b464b62",
       "url": "https://github.com/mattpocock/skills.git"
     },
     "code-simplification": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -73,7 +73,7 @@
       "url": "https://github.com/addyosmani/agent-skills.git"
     },
     "codebase-design": {
-      "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -85,7 +85,7 @@
       "url": "https://github.com/mattpocock/skills.git"
     },
     "design-taste-frontend": {
-      "commit": "12af471f627f866411b4bd785b19646d3672784c",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -93,11 +93,11 @@
       "path": "skills/taste-skill",
       "ref": "main",
       "source": "taste",
-      "tree": "844f3cf223d25a29e75f7965d095a093938282df",
+      "tree": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
       "url": "https://github.com/Leonxlnx/taste-skill.git"
     },
     "documentation-and-adrs": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -105,11 +105,11 @@
       "path": "skills/documentation-and-adrs",
       "ref": "main",
       "source": "addy-osmani",
-      "tree": "011bbe7d0bc4576a03795dada8c1c48ee322cd1b",
+      "tree": "8802548e2186b1c32f371d858221b48ba4a0aa48",
       "url": "https://github.com/addyosmani/agent-skills.git"
     },
     "domain-modeling": {
-      "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -117,11 +117,11 @@
       "path": "skills/engineering/domain-modeling",
       "ref": "main",
       "source": "matt-pocock",
-      "tree": "ea30ee454ba264543dbe40737973b1a5afb9f0e6",
+      "tree": "6e2e1a485c9806f700102f7da1a5b0fa8a851dda",
       "url": "https://github.com/mattpocock/skills.git"
     },
     "durable-objects": {
-      "commit": "1f2cd0a19588e2c6197c91dd7c71729df1fb6156",
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
       "license": "Apache-2.0",
       "license_paths": [
         "LICENSE"
@@ -203,7 +203,7 @@
       "url": "https://github.com/openai/skills.git"
     },
     "internal-comms": {
-      "commit": "ca45fc496a3436251f191354091d557da31c15b5",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "license": "Apache-2.0",
       "license_paths": [],
       "path": "skills/internal-comms",
@@ -223,7 +223,7 @@
       "url": "https://github.com/openai/skills.git"
     },
     "literature-review": {
-      "commit": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
       "license": "MIT",
       "license_paths": [
         "LICENSE.md"
@@ -235,7 +235,7 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git"
     },
     "matplotlib": {
-      "commit": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
       "license": "MIT",
       "license_paths": [
         "LICENSE.md"
@@ -247,7 +247,7 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git"
     },
     "mcp-builder": {
-      "commit": "ca45fc496a3436251f191354091d557da31c15b5",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "license": "Apache-2.0",
       "license_paths": [],
       "path": "skills/mcp-builder",
@@ -257,7 +257,7 @@
       "url": "https://github.com/anthropics/skills.git"
     },
     "nextjs-on-cloudflare": {
-      "commit": "1f2cd0a19588e2c6197c91dd7c71729df1fb6156",
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
       "license": "Apache-2.0",
       "license_paths": [
         "LICENSE"
@@ -279,7 +279,7 @@
       "url": "https://github.com/openai/skills.git"
     },
     "performance-optimization": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -287,11 +287,11 @@
       "path": "skills/performance-optimization",
       "ref": "main",
       "source": "addy-osmani",
-      "tree": "dcbfd29d22392c1e2476f7da337537025e30bc51",
+      "tree": "c831870d50f898dceef150129045387faf2f4cbc",
       "url": "https://github.com/addyosmani/agent-skills.git"
     },
     "planning-and-task-breakdown": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -299,11 +299,11 @@
       "path": "skills/planning-and-task-breakdown",
       "ref": "main",
       "source": "addy-osmani",
-      "tree": "3045f95a156dc71d7b5ac1e29ce795bb5cac2b71",
+      "tree": "78a685ef05e26464f612b8b08415878cd086cf58",
       "url": "https://github.com/addyosmani/agent-skills.git"
     },
     "planning-with-files": {
-      "commit": "0fa6c79885e14534074cb7df8535e1efa3dc7149",
+      "commit": "e19a7a10a201e7affea7ff00c1a6bfb21a2444e5",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -311,7 +311,7 @@
       "path": ".agents/skills/planning-with-files",
       "ref": "master",
       "source": "planning",
-      "tree": "f4f40576be41123b48099ad91c72eab3f64d8f9f",
+      "tree": "7aa0a9e49282b01ab361329e2c82aa39e21d39c3",
       "url": "https://github.com/OthmanAdi/planning-with-files.git"
     },
     "playwright": {
@@ -325,7 +325,7 @@
       "url": "https://github.com/openai/skills.git"
     },
     "ponytail-review": {
-      "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -333,11 +333,11 @@
       "path": "skills/ponytail-review",
       "ref": "main",
       "source": "ponytail",
-      "tree": "8ad8430c42a6f8cd18758dddb70cfee399725de6",
+      "tree": "9b36c08f8b581ba4ba1c6a77f63b17ba6c91eda9",
       "url": "https://github.com/DietrichGebert/ponytail.git"
     },
     "pytorch-lightning": {
-      "commit": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
       "license": "MIT",
       "license_paths": [
         "LICENSE.md"
@@ -349,7 +349,7 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git"
     },
     "scientific-writing": {
-      "commit": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
       "license": "MIT",
       "license_paths": [
         "LICENSE.md"
@@ -361,7 +361,7 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git"
     },
     "scikit-learn": {
-      "commit": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
       "license": "MIT",
       "license_paths": [
         "LICENSE.md"
@@ -373,7 +373,7 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git"
     },
     "security-and-hardening": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -381,7 +381,7 @@
       "path": "skills/security-and-hardening",
       "ref": "main",
       "source": "addy-osmani",
-      "tree": "9fb34870625f80d5cac82625f388c0d81d3b525a",
+      "tree": "9aa16796040a4553100b41a130e1b55e31f1d1ef",
       "url": "https://github.com/addyosmani/agent-skills.git"
     },
     "security-best-practices": {
@@ -405,7 +405,7 @@
       "url": "https://github.com/openai/skills.git"
     },
     "spec-driven-development": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -413,11 +413,11 @@
       "path": "skills/spec-driven-development",
       "ref": "main",
       "source": "addy-osmani",
-      "tree": "857f385f3e91cf22fc7588116fc22aed72476efe",
+      "tree": "1897c29ed4dcf99aa9fa89545ba0437572bc5b48",
       "url": "https://github.com/addyosmani/agent-skills.git"
     },
     "statistical-analysis": {
-      "commit": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
       "license": "MIT",
       "license_paths": [
         "LICENSE.md"
@@ -429,7 +429,7 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git"
     },
     "systematic-debugging": {
-      "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -437,11 +437,11 @@
       "path": "skills/systematic-debugging",
       "ref": "main",
       "source": "superpowers",
-      "tree": "108961c080a6837ad8a188a553e593cc5e6df62d",
+      "tree": "3b1676fa82dd5df1bf484191646c6a80274ff1be",
       "url": "https://github.com/obra/superpowers.git"
     },
     "test-driven-development": {
-      "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -453,7 +453,7 @@
       "url": "https://github.com/obra/superpowers.git"
     },
     "ui-ux-pro-max": {
-      "commit": "713eef51b04efc98d6fa565323b495f7c9c89fd4",
+      "commit": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -461,31 +461,31 @@
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
       "source": "ui-ux",
-      "tree": "e421a9fda8e43f1a8dd7f42cbc655e5bca93ee8c",
+      "tree": "9782a3501acfc6ddc2e2cc866df96d69620b202d",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git"
     },
     "vercel-composition-patterns": {
-      "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "license": "MIT",
       "license_paths": [],
       "path": "skills/composition-patterns",
       "ref": "main",
       "source": "vercel",
-      "tree": "bf90d0a4b83ea054653350f9c67f6de235d3a368",
+      "tree": "e55d99229b270a9a9ae203937ae20fc0868db07f",
       "url": "https://github.com/vercel-labs/agent-skills.git"
     },
     "vercel-react-best-practices": {
-      "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "license": "MIT",
       "license_paths": [],
       "path": "skills/react-best-practices",
       "ref": "main",
       "source": "vercel",
-      "tree": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "tree": "a77b7afc12ff3069c9742c7e821e03657c1ebd39",
       "url": "https://github.com/vercel-labs/agent-skills.git"
     },
     "verification-before-completion": {
-      "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "license": "MIT",
       "license_paths": [
         "LICENSE"
@@ -497,17 +497,17 @@
       "url": "https://github.com/obra/superpowers.git"
     },
     "web-design-guidelines": {
-      "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "license": "MIT",
       "license_paths": [],
       "path": "skills/web-design-guidelines",
       "ref": "main",
       "source": "vercel",
-      "tree": "3116f3e62dbd02b44a598b1aa690d2a8938e8f89",
+      "tree": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
       "url": "https://github.com/vercel-labs/agent-skills.git"
     },
     "workers-best-practices": {
-      "commit": "1f2cd0a19588e2c6197c91dd7c71729df1fb6156",
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
       "license": "Apache-2.0",
       "license_paths": [
         "LICENSE"
@@ -515,11 +515,11 @@
       "path": "skills/workers-best-practices",
       "ref": "main",
       "source": "cloudflare",
-      "tree": "302f7f55037fe9396dfcd961d8877d020391104c",
+      "tree": "072d5652eb54872cb12be665e03b372ac8ff4fcc",
       "url": "https://github.com/cloudflare/skills.git"
     },
     "wrangler": {
-      "commit": "1f2cd0a19588e2c6197c91dd7c71729df1fb6156",
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
       "license": "Apache-2.0",
       "license_paths": [
         "LICENSE"
@@ -527,33 +527,33 @@
       "path": "skills/wrangler",
       "ref": "main",
       "source": "cloudflare",
-      "tree": "a008bb54eab6653272b18ee0f74ba656bb19ac8d",
+      "tree": "a54a927ec27636754195222ccb60e762eb5c768a",
       "url": "https://github.com/cloudflare/skills.git"
     }
   },
   "sources": {
     "addy-osmani": {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "ref": "main",
       "url": "https://github.com/addyosmani/agent-skills.git"
     },
     "anthropic": {
-      "commit": "ca45fc496a3436251f191354091d557da31c15b5",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "ref": "main",
       "url": "https://github.com/anthropics/skills.git"
     },
     "caveman": {
-      "commit": "2e068f735253cce28256744804785f01887d9646",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
       "ref": "main",
       "url": "https://github.com/JuliusBrussee/caveman.git"
     },
     "cloudflare": {
-      "commit": "1f2cd0a19588e2c6197c91dd7c71729df1fb6156",
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
       "ref": "main",
       "url": "https://github.com/cloudflare/skills.git"
     },
     "matt-pocock": {
-      "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "ref": "main",
       "url": "https://github.com/mattpocock/skills.git"
     },
@@ -563,37 +563,37 @@
       "url": "https://github.com/openai/skills.git"
     },
     "planning": {
-      "commit": "0fa6c79885e14534074cb7df8535e1efa3dc7149",
+      "commit": "e19a7a10a201e7affea7ff00c1a6bfb21a2444e5",
       "ref": "master",
       "url": "https://github.com/OthmanAdi/planning-with-files.git"
     },
     "ponytail": {
-      "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
       "ref": "main",
       "url": "https://github.com/DietrichGebert/ponytail.git"
     },
     "scientific": {
-      "commit": "a25cf9ec00e2745d03f8704acf6f6919694ccd9a",
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
       "ref": "main",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git"
     },
     "superpowers": {
-      "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "ref": "main",
       "url": "https://github.com/obra/superpowers.git"
     },
     "taste": {
-      "commit": "12af471f627f866411b4bd785b19646d3672784c",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
       "ref": "main",
       "url": "https://github.com/Leonxlnx/taste-skill.git"
     },
     "ui-ux": {
-      "commit": "713eef51b04efc98d6fa565323b495f7c9c89fd4",
+      "commit": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1",
       "ref": "main",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git"
     },
     "vercel": {
-      "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "ref": "main",
       "url": "https://github.com/vercel-labs/agent-skills.git"
     }
